@@ -1,0 +1,89 @@
+﻿[
+    {
+        "id":  "d4ecplki8510hjo1ks7k",
+        "function_id":  "d4elagtvmrr2o8jqmk2j",
+        "created_at":  "2026-04-15T09:08:13.778Z",
+        "runtime":  "nodejs18",
+        "entrypoint":  "index.handler",
+        "resources":  {
+                          "memory":  "1073741824"
+                      },
+        "execution_timeout":  "600s",
+        "service_account_id":  "ajeblt62b03srn0g1k4s",
+        "image_size":  "4911104",
+        "status":  "ACTIVE",
+        "tags":  [
+                     "$latest"
+                 ],
+        "log_options":  {
+                            "folder_id":  "b1gnufc37haf3rrd9ion"
+                        },
+        "concurrency":  "1",
+        "metadata_options":  {
+
+                             }
+    },
+    {
+        "id":  "d4e6093ik3htdq7h3vpu",
+        "function_id":  "d4elagtvmrr2o8jqmk2j",
+        "created_at":  "2026-04-02T09:10:56.922Z",
+        "runtime":  "nodejs18",
+        "entrypoint":  "index.handler",
+        "resources":  {
+                          "memory":  "1073741824"
+                      },
+        "execution_timeout":  "600s",
+        "service_account_id":  "ajeblt62b03srn0g1k4s",
+        "image_size":  "4919296",
+        "status":  "OBSOLETE",
+        "log_options":  {
+                            "folder_id":  "b1gnufc37haf3rrd9ion"
+                        },
+        "concurrency":  "1",
+        "metadata_options":  {
+
+                             }
+    },
+    {
+        "id":  "d4e6k700jmpjbi5affue",
+        "function_id":  "d4elagtvmrr2o8jqmk2j",
+        "created_at":  "2026-04-02T09:03:54.240Z",
+        "runtime":  "nodejs18",
+        "entrypoint":  "index.handler",
+        "resources":  {
+                          "memory":  "1073741824"
+                      },
+        "execution_timeout":  "600s",
+        "service_account_id":  "ajeblt62b03srn0g1k4s",
+        "image_size":  "4907008",
+        "status":  "OBSOLETE",
+        "log_options":  {
+                            "folder_id":  "b1gnufc37haf3rrd9ion"
+                        },
+        "concurrency":  "1",
+        "metadata_options":  {
+
+                             }
+    },
+    {
+        "id":  "d4eim4gd7ekap842ffie",
+        "function_id":  "d4elagtvmrr2o8jqmk2j",
+        "created_at":  "2025-07-08T10:37:30.807Z",
+        "runtime":  "nodejs18",
+        "entrypoint":  "index.handler",
+        "resources":  {
+                          "memory":  "1073741824"
+                      },
+        "execution_timeout":  "600s",
+        "service_account_id":  "ajeblt62b03srn0g1k4s",
+        "image_size":  "2834432",
+        "status":  "OBSOLETE",
+        "log_options":  {
+                            "folder_id":  "b1gnufc37haf3rrd9ion"
+                        },
+        "concurrency":  "1",
+        "metadata_options":  {
+
+                             }
+    }
+]

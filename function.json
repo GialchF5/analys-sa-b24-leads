@@ -1,0 +1,13 @@
+﻿{
+    "id":  "d4elagtvmrr2o8jqmk2j",
+    "folder_id":  "b1gnufc37haf3rrd9ion",
+    "created_at":  "2025-03-27T17:25:02.629Z",
+    "name":  "analys-sa-b24-leads",
+    "description":  "Загружает данные о доступных к покупке лидах в MySQL",
+    "labels":  {
+                   "author":  "gilach"
+               },
+    "http_invoke_url":  "https://functions.yandexcloud.net/d4elagtvmrr2o8jqmk2j",
+    "status":  "ACTIVE",
+    "folder_name":  "sl"
+}
